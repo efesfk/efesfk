@@ -1,11 +1,8 @@
 
-# Hello, I'm Efe! 👋
+<h2>📊 GitHub Statistics</h2>
 
-## 📊 GitHub Statistics
+<img src="https://github-readme-stats.vercel.app/api?username=efesfk&show_icons=true&theme=tokyonight" />
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=efesfk&show_icons=true&theme=tokyonight&locale=tr)
+<h2>💻 Most Used Languages</h2>
 
-## 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=efesfk&layout=compact&theme=tokyonight&locale=tr)
-
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=efesfk&layout=compact&theme=tokyonight" />
